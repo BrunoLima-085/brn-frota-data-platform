@@ -1,24 +1,24 @@
 # Status do pipeline
 
-- **Última execução:** 02/12/2026 13:57 (horário de Fortaleza)
+- **Última execução:** 03/12/2026 08:46 (horário de Fortaleza)
 - **Resultado:** ✅ sucesso
-- **Simulação até:** 01/12/2026
-- **Duração:** 192 s (gerar 54 s, bronze 98 s, frota 2 s, telemetria 3 s, manutencao 2 s, gold 16 s, testes 5 s, retencao 2 s, resumo 3 s, dashboard 8 s)
+- **Simulação até:** 02/12/2026
+- **Duração:** 244 s (gerar 79 s, bronze 115 s, frota 2 s, telemetria 11 s, manutencao 4 s, gold 15 s, testes 6 s, retencao 2 s, resumo 3 s, dashboard 7 s)
 
 | Indicador | Valor |
 | --- | --- |
-| Período dos dados | 01/05/2026 a 01/12/2026 |
-| Viagens (gold) | 101.911 |
-| Alertas (gold) | 78.795 |
+| Período dos dados | 01/05/2026 a 02/12/2026 |
+| Viagens (gold) | 102.452 |
+| Alertas (gold) | 79.293 |
 | Ordens de serviço (gold) | 209 |
-| Outliers aguardando revisão | 35 |
+| Outliers aguardando revisão | 36 |
 | OS em quarentena | 3 |
-| Tamanho do banco | 264 MB |
+| Tamanho do banco | 266 MB |
 
 ## Testes de qualidade
 
 ```
-Relatório de qualidade — 02/12/2026 16:57:27
+Relatório de qualidade — 03/12/2026 11:45:54
 
 [OK    ] gold   | fato_alertas = silver.alertas menos a regra do motor ocioso
 [OK    ] gold   | fato_utilizacao = silver.viagens
@@ -33,16 +33,16 @@ Relatório de qualidade — 02/12/2026 16:57:27
 [AVISO ] gold   | OS com veículo substituto sem placa do substituto -> 3
 [OK    ] gold   | OS com status digitado diferente da etapa pelas datas
 [OK    ] gold   | veículo ativo sem alocação vigente
-[AVISO ] silver | outliers aguardando revisão (Pendente) -> 35
+[AVISO ] silver | outliers aguardando revisão (Pendente) -> 36
 [AVISO ] silver | OS em quarentena -> 3
 
 Contagens:
-  bronze: 131
-  silver.alertas: 84.866
-  silver.viagens: 101.911
+  bronze: 134
+  silver.alertas: 85.393
+  silver.viagens: 102.452
   silver.os_manutencao: 209
-  gold.fato_alertas: 78.795
-  gold.fato_utilizacao: 101.911
+  gold.fato_alertas: 79.293
+  gold.fato_utilizacao: 102.452
   gold.fato_manutencao: 209
 
 15 testes | 12 OK | 3 aviso(s) | 0 crítico(s) falhando
