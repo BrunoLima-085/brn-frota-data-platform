@@ -1,24 +1,24 @@
 # Status do pipeline
 
-- **Última execução:** 18/12/2026 21:48 (horário de Fortaleza)
+- **Última execução:** 19/12/2026 12:05 (horário de Fortaleza)
 - **Resultado:** ✅ sucesso
-- **Simulação até:** 17/12/2026
-- **Duração:** 260 s (gerar 99 s, bronze 125 s, frota 2 s, telemetria 2 s, manutencao 1 s, gold 16 s, testes 5 s, retencao 2 s, resumo 2 s, dashboard 6 s)
+- **Simulação até:** 18/12/2026
+- **Duração:** 235 s (gerar 58 s, bronze 122 s, frota 2 s, telemetria 13 s, manutencao 5 s, gold 16 s, testes 7 s, retencao 2 s, resumo 3 s, dashboard 7 s)
 
 | Indicador | Valor |
 | --- | --- |
-| Período dos dados | 01/05/2026 a 17/12/2026 |
-| Viagens (gold) | 109.625 |
-| Alertas (gold) | 85.046 |
-| Ordens de serviço (gold) | 226 |
-| Outliers aguardando revisão | 37 |
+| Período dos dados | 01/05/2026 a 18/12/2026 |
+| Viagens (gold) | 110.196 |
+| Alertas (gold) | 85.521 |
+| Ordens de serviço (gold) | 227 |
+| Outliers aguardando revisão | 38 |
 | OS em quarentena | 3 |
-| Tamanho do banco | 291 MB |
+| Tamanho do banco | 293 MB |
 
 ## Testes de qualidade
 
 ```
-Relatório de qualidade — 19/12/2026 00:48:46
+Relatório de qualidade — 19/12/2026 15:05:12
 
 [OK    ] gold   | fato_alertas = silver.alertas menos a regra do motor ocioso
 [OK    ] gold   | fato_utilizacao = silver.viagens
@@ -33,17 +33,17 @@ Relatório de qualidade — 19/12/2026 00:48:46
 [AVISO ] gold   | OS com veículo substituto sem placa do substituto -> 3
 [OK    ] gold   | OS com status digitado diferente da etapa pelas datas
 [OK    ] gold   | veículo ativo sem alocação vigente
-[AVISO ] silver | outliers aguardando revisão (Pendente) -> 37
+[AVISO ] silver | outliers aguardando revisão (Pendente) -> 38
 [AVISO ] silver | OS em quarentena -> 3
 
 Contagens:
-  bronze: 179
-  silver.alertas: 91.554
-  silver.viagens: 109.625
-  silver.os_manutencao: 226
-  gold.fato_alertas: 85.046
-  gold.fato_utilizacao: 109.625
-  gold.fato_manutencao: 226
+  bronze: 182
+  silver.alertas: 92.075
+  silver.viagens: 110.196
+  silver.os_manutencao: 227
+  gold.fato_alertas: 85.521
+  gold.fato_utilizacao: 110.196
+  gold.fato_manutencao: 227
 
 15 testes | 12 OK | 3 aviso(s) | 0 crítico(s) falhando
 ```
