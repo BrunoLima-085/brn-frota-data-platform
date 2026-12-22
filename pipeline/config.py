@@ -35,7 +35,7 @@ OCIOSO_MINIMO_MIN = 5            # motor ocioso só conta a partir de 5 minutos
 VELOCIDADE_CONFIAVEL_KMH = 150   # >= 150 km/h só vale se o odômetro confirmar
 VELOCIDADE_IMPLICITA_MAX = 200   # viagem com média acima disso é fisicamente impossível
 EFICIENCIA_MAX_KM_L = 100        # nenhum veículo da frota faz mais que isso
-RETENCAO_BRONZE_DIAS = 90        # linhas brutas de lotes tratados mais antigos que isso são apagadas
+RETENCAO_BRONZE_DIAS = 15        # linhas brutas de lotes tratados mais antigos que isso são apagadas
 
 PADRAO_PLACA = r"^[A-Z]{3}[0-9][A-Z0-9][0-9]{2}$"   # antigo AAA9999 ou Mercosul AAA9A99
 
