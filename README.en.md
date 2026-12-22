@@ -28,7 +28,7 @@ Every day at 06:17 (UTC−3), GitHub Actions:
 3. **cleans into silver**: typing, deduplication, merging of record versions, standardization, quarantine and outlier review;
 4. **builds the gold star schema** with SQL functions;
 5. **runs 15 cross-layer data quality tests**; a failing critical test fails the run;
-6. **applies bronze retention** (90 days), commits the weekly summary and run status;
+6. **applies bronze retention** (15 days), commits the weekly summary and run status;
 7. **exports the gold views** and **publishes the dashboard** to GitHub Pages.
 
 ```mermaid
@@ -125,7 +125,7 @@ Open `dashboard/index.html` in a browser.
 
 ## Known limits and next steps
 
-- The Supabase free tier has 500 MB; at ~0.6 MB/day (silver + gold) it lasts about a year before silver also needs retention.
+- The Supabase free tier has 500 MB; on 12/22/2026 the database is at 186 MB (bronze retention was cut from 90 to 15 days, down from 325 MB). Silver and gold have no retention yet; a window will be defined as the database approaches the limit.
 - Next: local environment with Docker, gold transformations in dbt, orchestration with Airflow.
 
 ---
