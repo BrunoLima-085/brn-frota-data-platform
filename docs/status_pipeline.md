@@ -1,24 +1,24 @@
 # Status do pipeline
 
-- **Última execução:** 21/12/2026 23:49 (horário de Fortaleza)
+- **Última execução:** 22/12/2026 13:57 (horário de Fortaleza)
 - **Resultado:** ✅ sucesso
-- **Simulação até:** 20/12/2026
-- **Duração:** 222 s (gerar 83 s, bronze 106 s, frota 2 s, telemetria 2 s, manutencao 1 s, gold 15 s, testes 5 s, retencao 1 s, resumo 2 s, dashboard 6 s)
+- **Simulação até:** 21/12/2026
+- **Duração:** 290 s (gerar 89 s, bronze 146 s, frota 2 s, telemetria 11 s, manutencao 5 s, gold 18 s, testes 8 s, retencao 2 s, resumo 3 s, dashboard 7 s)
 
 | Indicador | Valor |
 | --- | --- |
-| Período dos dados | 01/05/2026 a 20/12/2026 |
-| Viagens (gold) | 110.781 |
-| Alertas (gold) | 85.716 |
+| Período dos dados | 01/05/2026 a 21/12/2026 |
+| Viagens (gold) | 111.333 |
+| Alertas (gold) | 86.157 |
 | Ordens de serviço (gold) | 227 |
 | Outliers aguardando revisão | 38 |
 | OS em quarentena | 3 |
-| Tamanho do banco | 295 MB |
+| Tamanho do banco | 188 MB |
 
 ## Testes de qualidade
 
 ```
-Relatório de qualidade — 22/12/2026 02:49:19
+Relatório de qualidade — 22/12/2026 16:57:11
 
 [OK    ] gold   | fato_alertas = silver.alertas menos a regra do motor ocioso
 [OK    ] gold   | fato_utilizacao = silver.viagens
@@ -37,12 +37,12 @@ Relatório de qualidade — 22/12/2026 02:49:19
 [AVISO ] silver | OS em quarentena -> 3
 
 Contagens:
-  bronze: 188
-  silver.alertas: 92.301
-  silver.viagens: 110.781
+  bronze: 191
+  silver.alertas: 92.784
+  silver.viagens: 111.333
   silver.os_manutencao: 227
-  gold.fato_alertas: 85.716
-  gold.fato_utilizacao: 110.781
+  gold.fato_alertas: 86.157
+  gold.fato_utilizacao: 111.333
   gold.fato_manutencao: 227
 
 15 testes | 12 OK | 3 aviso(s) | 0 crítico(s) falhando
