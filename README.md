@@ -28,7 +28,7 @@ Todo dia, às 06:17 (Fortaleza), o GitHub Actions:
 3. **trata na silver**: tipagem, deduplicação, consolidação de versões, padronização, quarentena e separação de outliers para revisão;
 4. **monta a gold** (modelo estrela) com funções em SQL;
 5. **roda 15 testes de qualidade** entre as camadas; teste crítico falhando derruba a execução;
-6. **aplica a retenção** da bronze (90 dias), grava o resumo semanal e o status no repositório;
+6. **aplica a retenção** da bronze (15 dias), grava o resumo semanal e o status no repositório;
 7. **exporta as views** da gold e **publica o dashboard** no GitHub Pages.
 
 ```mermaid
@@ -146,7 +146,7 @@ docs/         status da última execução e resumos semanais (gravados pelo pip
 
 ## Limites conhecidos e próximos passos
 
-- O plano gratuito do Supabase tem 500 MB; no ritmo atual (~0,6 MB/dia na silver + gold), cabe cerca de um ano antes de precisar de retenção também na silver.
+- O plano gratuito do Supabase tem 500 MB; em 22/12/2026 o banco está em 186 MB (a retenção da bronze foi reduzida de 90 para 15 dias, o que baixou de 325 MB). Silver e gold ainda não têm retenção; a janela será definida quando o banco se aproximar do limite.
 - Próximos passos: ambiente local com Docker, transformações da gold em dbt, orquestração com Airflow.
 
 ---
