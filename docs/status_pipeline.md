@@ -1,9 +1,9 @@
 # Status do pipeline
 
-- **Última execução:** 26/12/2026 16:47 (horário de Fortaleza)
+- **Última execução:** 26/12/2026 22:00 (horário de Fortaleza)
 - **Resultado:** ✅ sucesso
 - **Simulação até:** 25/12/2026
-- **Duração:** 258 s (gerar 93 s, bronze 127 s, frota 2 s, telemetria 3 s, manutencao 1 s, gold 16 s, testes 5 s, retencao 2 s, resumo 2 s, dashboard 7 s)
+- **Duração:** 195 s (gerar 63 s, bronze 100 s, frota 1 s, telemetria 2 s, manutencao 1 s, gold 15 s, testes 4 s, retencao 1 s, resumo 2 s, dashboard 5 s)
 
 | Indicador | Valor |
 | --- | --- |
@@ -18,7 +18,7 @@
 ## Testes de qualidade
 
 ```
-Relatório de qualidade — 26/12/2026 19:47:29
+Relatório de qualidade — 27/12/2026 01:00:50
 
 [OK    ] gold   | fato_alertas = silver.alertas menos a regra do motor ocioso
 [OK    ] gold   | fato_utilizacao = silver.viagens
